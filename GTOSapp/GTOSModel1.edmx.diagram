@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="fc918ea472784279b306443b23d42269" Name="Diagram1">
+        <EntityTypeShape EntityType="GTOSModel1.Game" Width="1.5" PointX="0.75" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="GTOSModel1.Match" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="GTOSModel1.Player" Width="1.5" PointX="7.5" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GTOSModel1.Result" Width="1.5" PointX="7.5" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="GTOSModel1.Team" Width="1.5" PointX="5.25" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GTOSModel1.Tournament" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="GTOSModel1.FK_Tournament_Game" ManuallyRouted="false" />
+        <AssociationConnector Association="GTOSModel1.FK_Match_Tournament" ManuallyRouted="false" />
+        <AssociationConnector Association="GTOSModel1.FK_Result_Match" ManuallyRouted="false" />
+        <AssociationConnector Association="GTOSModel1.FK_Player_Team" ManuallyRouted="false" />
+        <AssociationConnector Association="GTOSModel1.FK_Result_Team" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
